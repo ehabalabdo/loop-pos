@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Loop brand color */
+:root {
+  --color-loop: #6C63FF;
+}
+
+/* Utility class for brand color */
+.bg-loop { background-color: var(--color-loop); }
+.text-loop { color: var(--color-loop); }
+.border-loop { border-color: var(--color-loop); }
+.ring-loop { --tw-ring-color: var(--color-loop); }
+.shadow-loop { --tw-shadow-color: var(--color-loop); }
+
+/* Dark mode bg variants with loop */
+.bg-loop\/5 { background-color: rgb(108 99 255 / 0.05); }
+.bg-loop\/10 { background-color: rgb(108 99 255 / 0.1); }
+.bg-loop\/20 { background-color: rgb(108 99 255 / 0.2); }
+.border-loop\/20 { border-color: rgb(108 99 255 / 0.2); }
+.border-loop\/30 { border-color: rgb(108 99 255 / 0.3); }
+.ring-loop\/5 { --tw-ring-color: rgb(108 99 255 / 0.05); }
+.ring-loop\/10 { --tw-ring-color: rgb(108 99 255 / 0.1); }
+.shadow-loop\/40 { --tw-shadow-color: rgb(108 99 255 / 0.4); }
+
+.hover\:bg-loop:hover { background-color: var(--color-loop); }
+.hover\:text-loop:hover { color: var(--color-loop); }
+.hover\:border-loop:hover { border-color: var(--color-loop); }
+.hover\:shadow-loop\/40:hover { --tw-shadow-color: rgb(108 99 255 / 0.4); }
+.focus\:border-loop:focus { border-color: var(--color-loop); }
+.group-hover\:border-loop:is(.group:hover *) { border-color: var(--color-loop); }
+.group-hover\:text-loop:is(.group:hover *) { color: var(--color-loop); }
